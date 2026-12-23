@@ -1,8 +1,8 @@
-# Gradle OCI Plugin Example: Java Application
+# OCI Gradle Plugin Example: Java Application
 
 This example project produces a Java application that prints "Hello World!" and the Java version.
 
-The application is bundled as an OCI/Docker image by using the Gradle OCI Plugin.
+The application is bundled as an OCI/Docker image by using the OCI Gradle plugin.
 Look at the OCI image definition in [build.gradle.kts](build.gradle.kts).
 
 This example lets you use the created OCI image in the following ways:

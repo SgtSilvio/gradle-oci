@@ -1,14 +1,14 @@
-# Gradle OCI Plugin Example: Java Application
+# OCI Gradle Plugin Example: Java Application
 
 > [!NOTE]
 > This example is the same as [java-app](../java-app).
 > The only difference is the use of the Groovy DSL in Gradle build scripts.
-> The Kotlin DSL is recommended if you use the Gradle OCI Plugin as the focus lies on providing the best user experience with the Kotlin DSL.
+> The Kotlin DSL is recommended if you use the OCI Gradle plugin as the focus lies on providing the best user experience with the Kotlin DSL.
 > It is possible to use the Groovy DSL though, there are only a few differences where the Groovy DSL needs a few more characters.
 
 This example project produces a Java application that prints "Hello World!" and the Java version.
 
-The application is bundled as an OCI/Docker image by using the Gradle OCI Plugin.
+The application is bundled as an OCI/Docker image by using the OCI Gradle plugin.
 Look at the OCI image definition in [build.gradle](build.gradle).
 
 This example lets you use the created OCI image in the following ways:

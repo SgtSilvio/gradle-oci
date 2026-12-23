@@ -13,7 +13,7 @@ plugins {
 group = "io.github.sgtsilvio.gradle"
 
 metadata {
-    readableName = "Gradle OCI Plugin"
+    readableName = "OCI Gradle Plugin"
     description = "Gradle plugin to ease using and producing (multi-arch) OCI images without requiring external tools"
     license {
         apache2()
