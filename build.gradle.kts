@@ -13,6 +13,7 @@ plugins {
 group = "io.github.sgtsilvio.gradle"
 
 metadata {
+    moduleName = "$group.oci"
     readableName = "OCI Gradle Plugin"
     description = "Gradle plugin to ease using and producing (multi-arch) OCI images without requiring external tools"
     license {
@@ -31,6 +32,7 @@ metadata {
 
 kotlin {
     jvmToolchain(25)
+    compilerOptions.moduleName = metadata.moduleName
 }
 
 tasks.compileKotlin {
@@ -72,8 +74,8 @@ dependencies {
 gradlePlugin {
     plugins {
         create("oci") {
-            id = "$group.$name"
-            implementationClass = "$group.$name.OciPlugin"
+            id = metadata.moduleName.get()
+            implementationClass = "${metadata.moduleName.get()}.OciPlugin"
             tags = listOf("oci", "oci-image", "docker", "docker-image", "multi-arch")
             compatibility {
                 features {
