@@ -80,7 +80,7 @@ abstract class PushOciImagesTask @Inject constructor(private val workerExecutor:
         description = "Pushes to the registry defined with the specified name in oci.registries (searches in this project first, then in settings).",
     )
     protected fun setRegistryName(registryName: String) = registry.from(
-        project.extensions.getByType(OciExtension::class).registries.list.findByName(registryName)
+        project.extensions.getByType<OciExtension>().registries.list.findByName(registryName)
             ?: project.settingsRegistriesService?.registries?.findByName(registryName)
             ?: throw IllegalArgumentException("Registry with name '$registryName' not found.")
     )
