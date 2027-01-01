@@ -7,7 +7,7 @@ commons-lang = "3.22.0"
 json = "20261213"
 junit-jupiter = "6.1.3"
 netty = "4.2.22.Final"
-oci-registry = "0.7.0"
+oci-registry = "0.8.0"
 reactor-kotlin = "1.3.3"
 reactor-netty = "1.4.1"
 
